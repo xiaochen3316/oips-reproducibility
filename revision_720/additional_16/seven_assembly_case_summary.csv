@@ -1,0 +1,8 @@
+PDB,protein,reference_CCD,contact_type,assembly_chains,reference_instances,top3_4A_assembly,top3_4A_pooled_lower,top3_4A_pooled_upper,top3_3A_assembly,top3_3A_pooled_lower,top3_3A_pooled_upper,reused_two_source
+1F4J,Catalase,HEM,interchain,4,4,1,1,1,1,1,1,no
+2HPA,Protein (acid phosphatase),PT3,intrachain,2,2,1,1,1,1,1,1,no
+3W4U,Hemoglobin subunit beta,HEM,intrachain,4,2,1,1,1,1,1,1,no
+5UO7,"Nitric oxide synthase, brain",H4B,interchain,2,2,1,0,0,1,0,0,"yes, retrospective"
+6YOM,Deoxynucleoside triphosphate triphosphohydrolase samhd1,CZF,interchain,4,4,0,0,0,0,0,0,no
+7KDB,S-adenosylmethionine synthase isoform type-2,WBS,interchain,2,2,1,0,0,0,0,0,"yes, retrospective"
+7LFX,Cgmp-gated cation channel alpha-1,PCG,intrachain,4,4,0,1,1,0,1,1,"yes, retrospective"

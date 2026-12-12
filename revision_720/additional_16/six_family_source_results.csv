@@ -1,0 +1,13 @@
+pdb_id,source,assembly_n,reference_instances,native_records,K_actual,legal_sets,full_list_matches_4A,top3_matches_4A_lower,top3_matches_4A_upper,full_list_matches_3A,top3_matches_3A_lower,top3_matches_3A_upper,strict_native_complete_center_fail_pairs,references_with_strict_pattern,definite_budget_omission_refs,reference_m_values,partial_pairs_retained,capacity_ceiling_K,gap_below_capacity_ceiling,status,no_experimental_gain_test
+1TRM,P2Rank2.0,2,2,18,3,1,2,1,1,2,1,1,0,[],1,"[1, 1]",4,2,1,EVALUABLE_SOURCE_SPECIFIC,True
+1TRM,Fpocket1.0,2,2,21,3,1,2,2,2,2,2,2,0,[],0,"[1, 1]",6,2,0,EVALUABLE_SOURCE_SPECIFIC,True
+4MDH,P2Rank2.0,2,2,10,3,1,2,2,2,2,2,2,0,[],0,"[1, 1]",4,2,0,EVALUABLE_SOURCE_SPECIFIC,True
+4MDH,Fpocket1.0,2,2,36,3,1,2,1,1,2,1,1,0,[],1,"[1, 1]",9,2,1,EVALUABLE_SOURCE_SPECIFIC,True
+4FBP,P2Rank2.0,4,4,51,3,1,4,0,0,4,0,0,0,[],4,"[1, 1, 1, 1]",9,3,3,EVALUABLE_SOURCE_SPECIFIC,True
+4FBP,Fpocket1.0,4,4,79,3,1,3,0,0,3,0,0,1,"[""4FBP|D:AMP:338:""]",3,"[1, 1, 1, 1]",18,3,3,EVALUABLE_SOURCE_SPECIFIC,True
+6Q21,P2Rank2.0,4,4,15,3,1,4,3,3,4,3,3,0,[],1,"[1, 1, 1, 1]",8,3,0,EVALUABLE_SOURCE_SPECIFIC,True
+6Q21,Fpocket1.0,4,4,40,3,1,4,2,2,4,2,2,0,[],2,"[1, 1, 1, 1]",10,3,1,EVALUABLE_SOURCE_SPECIFIC,True
+1GG2,P2Rank2.0,3,1,13,3,1,1,1,1,1,1,1,0,[],0,[1],4,1,0,EVALUABLE_SOURCE_SPECIFIC,True
+1GG2,Fpocket1.0,3,1,38,3,1,1,1,1,1,1,1,0,[],0,[1],6,1,0,EVALUABLE_SOURCE_SPECIFIC,True
+1AF6,P2Rank2.0,3,3,33,3,1,3,3,3,3,3,3,0,[],0,"[2, 2, 2]",3,3,0,EVALUABLE_SOURCE_SPECIFIC,True
+1AF6,Fpocket1.0,3,3,75,3,1,2,0,0,1,0,0,0,[],2,"[2, 2, 2]",13,3,3,EVALUABLE_SOURCE_SPECIFIC,True

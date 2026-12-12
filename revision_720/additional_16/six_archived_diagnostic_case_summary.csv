@@ -1,0 +1,7 @@
+PDB,protein,reference_ids,assembly_n,reference_instances,P2Rank_full_4A,P2Rank_top3_4A,Fpocket_full_4A,Fpocket_top3_4A,strict_native_support_center_fail_pairs
+1AF6,Maltoporin,1AF6|A:FRU:423:+A:GLC:422:; 1AF6|B:FRU:423:+B:GLC:422:; 1AF6|C:FRU:423:+C:GLC:422:,3,3,3,3,2,0,0
+1GG2,Heterotrimeric G(i) protein,1GG2|A:GDP:355:,3,1,1,1,1,1,0
+1TRM,Trypsin,1TRM|A:BEN:246:; 1TRM|B:BEN:246:,2,2,2,1,2,2,0
+4FBP,"Fructose 1,6-bisphosphatase",4FBP|A:AMP:338:; 4FBP|B:AMP:338:; 4FBP|C:AMP:338:; 4FBP|D:AMP:338:,4,4,4,0,3,0,1
+4MDH,Cytoplasmic malate dehydrogenase,4MDH|A:NAD:335:; 4MDH|B:NAD:335:,2,2,2,2,2,1,0
+6Q21,H-Ras catalytic domain,6Q21|A:GCP:180:; 6Q21|B:GCP:180:; 6Q21|C:GCP:180:; 6Q21|D:GCP:180:,4,4,4,3,4,2,0

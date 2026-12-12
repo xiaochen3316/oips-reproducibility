@@ -1,0 +1,4 @@
+PDB,protein,reference_CCD,fixed,equal,omit_interface,outcome
+3TCT,Transthyretin (TTR),3MI,1,1,1,"Top3@4A, at least one designated reference; 1=hit"
+4CFE,AMP-activated protein kinase (AMPK),992,0,0,0,"Top3@4A, at least one designated reference; 1=hit"
+5SVK,P2X3 receptor,ATP,0,0,0,"Top3@4A, at least one designated reference; 1=hit"

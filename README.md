@@ -2,6 +2,14 @@
 
 [简体中文](README.zh-CN.md) | [Reproduction guide](REPRODUCE.md)
 
+## Revised manuscript data | 720 candidates
+
+For *Assembly Context and Candidate Ranking in Oligomeric Protein Pocket Analysis*, start with the [revision data and analysis guide](revision_720/README.md). From the repository root, run `python revision_720/verify.py` to reproduce Table 1 using Python 3.10 or later.
+
+The primary analysis ranks 720 candidates across 21 structures. The earlier release used 733 candidates from the same 1,564 mappable predictions. Source membership is identical for 688 pairs. The remaining 45 historical groups correspond to 32 revised groups. See the [record-level crosswalk](revision_720/data/version_source_rows.csv) and the [16 supplementary structures](revision_720/additional_16/structural_panel_inventory_16.csv).
+
+## Historical release | 733 candidates
+
 This is the **public code and processed-data reproducibility repository** for
 the OIPS study. It contains the processed data, deterministic code, equations,
 and frozen reference outputs accompanying the manuscript:
@@ -14,7 +22,7 @@ OIPS-P score, maps post-hoc evidence, computes evaluation endpoints, and
 regenerates the released figures and reports. Its purpose is to make the
 reported processed analysis inspectable and repeatable.
 
-## Quick start
+## Historical quick start
 
 Use Python 3.11 or 3.12 in a clean environment from the repository root:
 
